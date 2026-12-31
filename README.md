@@ -1,4 +1,4 @@
-MARK: Voice Assistant
+## MARK: Voice Assistant
 
 MARK is a voice assistant for Windows, written in Python in a single file. It runs a small Flask server on your computer and opens in your browser, where you can speak or type commands. It can search the web, open apps, control windows and volume, take notes, read documents aloud and report the news and weather. An animated sphere reacts while it listens and speaks.
 
